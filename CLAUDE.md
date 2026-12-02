@@ -8,7 +8,7 @@
 | Campo | Valor |
 |-------|-------|
 | WhatsApp | +54 9 261 5258157 → `5492615258157` para `wa.me/` |
-| Instagram | [@LilaWirz](https://instagram.com/liwawirz) |
+| Instagram | [@lilawirz](https://www.instagram.com/lilawirz/) |
 | Airbnb / Booking | **Vuela Alto Mendoza** |
 | Experiencia | ~5 años en traslados y paseos turísticos |
 | Vehículos | Nissan Leaf 100% eléctrico + sedán BAIC EU5 100% eléctrico |
@@ -294,7 +294,7 @@ const url = 'https://wa.me/5492615258157?text=' + encodeURIComponent(texto);
 - El formulario es el protagonista — **no agregar más texto de relleno**
 - Debajo del formulario: links directos a redes y canales
   - WhatsApp: `https://wa.me/5492615258157`
-  - Instagram: `https://instagram.com/liwawirz`
+  - Instagram: `https://www.instagram.com/lilawirz/`
   - Airbnb: buscar perfil "Vuela Alto Mendoza" (URL pendiente — `<!-- REEMPLAZAR -->`)
   - Booking: buscar perfil "Vuela Alto Mendoza" (URL pendiente — `<!-- REEMPLAZAR -->`)
 
