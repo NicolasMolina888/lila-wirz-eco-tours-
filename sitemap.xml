@@ -1,7 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gomendozalilawirz.com/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/hero.jpg</image:loc>
+      <image:title>Traslados privados en Mendoza en auto eléctrico</image:title>
+      <image:caption>Brindis con copas de vino frente a un viñedo, un Nissan Leaf eléctrico y los Andes nevados en Mendoza</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/nissan-leaf-bodega.jpg</image:loc>
+      <image:title>Nissan Leaf eléctrico frente a una bodega en Mendoza</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/baic-eu5-electrico-mendoza.jpg</image:loc>
+      <image:title>BAIC EU5 eléctrico de Lila Wirz en Mendoza</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/lila-wirz-conductora-mendoza.jpg</image:loc>
+      <image:title>Lila Wirz, conductora local en Mendoza</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/bodega-vinedo.webp</image:loc>
+      <image:title>Bodega con viñedos y Andes nevados en Mendoza</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/montana-aconcagua.jpg</image:loc>
+      <image:title>Cerro Aconcagua, alta montaña de Mendoza</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/potrerillos.jpg</image:loc>
+      <image:title>Embalse Potrerillos, Mendoza</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/villavicencio.jpg</image:loc>
+      <image:title>Hotel histórico de Villavicencio, Mendoza</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gomendozalilawirz.com/city-tour-mendoza.jpg</image:loc>
+      <image:title>Cartel de Mendoza iluminado de noche</image:title>
+    </image:image>
   </url>
 </urlset>
